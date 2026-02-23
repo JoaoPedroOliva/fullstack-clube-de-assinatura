@@ -44,7 +44,7 @@
 html {
   font: var(--fw-base) var(--fs-base)/1.4 var(--ff-base);
   color: var(--text-body);
-  background-color: black;
+  background-color: var(--shape-background);
 }
 
 h1 {
@@ -62,6 +62,7 @@ h3 {
 
 button {
   font: var(--fw-bold) var(--fs-sm) var(--ff-base);
+  height: 2.5rem;
 }
 
 a {

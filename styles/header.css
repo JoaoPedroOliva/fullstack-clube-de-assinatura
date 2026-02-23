@@ -1,0 +1,41 @@
+section.hero {
+  max-width: 23.4375rem;
+  height: 29rem;
+
+  background: url(../assets/hero/hero-background.png) no-repeat center/cover;
+
+  border: 2px solid red;
+
+  & header {
+    padding-top: 1.25rem;
+    padding-inline: 1.25rem;
+
+    display: flex;
+    justify-content: space-between;
+
+    & figure {
+      background: url(../assets/icons/logo-symbol.svg) no-repeat center/cover;
+      width: 4.034375rem;
+      height: 3rem;
+    }
+  }
+}
+
+@media (width >= 80em) {
+  section.hero {
+    max-width: 90rem;
+    height: 59.25rem;
+
+    & header {
+      padding-top: 3.5rem;
+      padding-inline: 10rem;
+
+      & figure {
+        background: url(../assets/icons/logo-horizontal.svg) no-repeat
+          center/cover;
+        width: 14.375rem;
+        height: 3.625rem;
+      }
+    }
+  }
+}
