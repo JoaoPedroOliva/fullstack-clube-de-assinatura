@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --pink-light: #c59dd2;
+  --pink-base: #9547a5;
+  --pink-dark: #7d298a;
+  --pink-low: #3f0f41;
+
+  --blue-light: #73b6d2;
+  --blue-base: #358bb9;
+  --blue-mid: #2374a4;
+  --blue-dark: #144a72;
+  --blue-low: #08233c;
+
+  --shape-stroke: #002347;
+  --shape-hover: #001933;
+  --shape-base: #000f1f;
+  --shape-background: #00050a;
+
+  --text-title: #f8fbfb;
+  --text-body: #e2e7e9;
+  --text-label: #bac6c9;
+
+  --ff-base: "Raleway", sans-serif;
+
+  --fs-tag: 0.625rem;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.5rem;
+  --fs-xxl: 2.5rem;
+  --fs-xl: 2rem;
+  --fs-title: 1.75rem;
+
+  --fw-base: 400;
+  --fw-medium: 500;
+  --fw-bold: 800;
+}
+
+html {
+  font: var(--fw-base) var(--fs-base)/1.4 var(--ff-base);
+  color: var(--text-body);
+}
+
+@media (width >= 80em) {
+  :root {
+    --fs-lg: 1.25rem;
+    --fs-title: 3rem;
+  }
+}
