@@ -46,6 +46,29 @@ html {
   color: var(--text-body);
 }
 
+h1 {
+  font: var(--fw-bold) var(--fs-title) var(--ff-base);
+  color: var(--text-title);
+}
+
+h2 {
+  font: var(--fw-bold) var(--fs-lg) var(--ff-base);
+}
+
+h3 {
+  font: var(--fw-bold) var(--fs-base) var(--ff-base);
+}
+
+button {
+  font: var(--fw-bold) var(--fs-sm) var(--ff-base);
+}
+
+a {
+  text-decoration: none;
+  color: var(--blue-light);
+  font: var(--fw-base) var(--fs-sm) var(--ff-base);
+}
+
 @media (width >= 80em) {
   :root {
     --fs-lg: 1.25rem;
