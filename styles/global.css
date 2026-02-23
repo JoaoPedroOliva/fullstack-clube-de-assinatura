@@ -38,12 +38,13 @@
 
   --fw-base: 400;
   --fw-medium: 500;
-  --fw-bold: 800;
+  --fw-bold: 700;
 }
 
 html {
   font: var(--fw-base) var(--fs-base)/1.4 var(--ff-base);
   color: var(--text-body);
+  background-color: black;
 }
 
 h1 {
@@ -67,6 +68,10 @@ a {
   text-decoration: none;
   color: var(--blue-light);
   font: var(--fw-base) var(--fs-sm) var(--ff-base);
+
+  &:hover {
+    color: var(--text-body);
+  }
 }
 
 @media (width >= 80em) {

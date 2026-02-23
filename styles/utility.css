@@ -1,0 +1,101 @@
+.btn-primary {
+  padding: 0.75rem 1.25rem;
+  border: 0;
+  border-radius: 0.5rem;
+
+  background-color: var(--pink-dark);
+  font: var(--fw-bold) var(--fs-sm) var(--ff-base);
+  color: var(--text-title);
+
+  &:hover {
+    background-color: var(--pink-base);
+  }
+}
+
+.btn-secondary {
+  padding: 0.75rem 1.25rem;
+  border: 0;
+  border-radius: 0.5rem;
+
+  background-color: var(--blue-dark);
+  font: var(--fw-bold) var(--fs-sm) var(--ff-base);
+  color: var(--text-title);
+
+  &:hover {
+    background-color: var(--blue-base);
+  }
+}
+
+a.social-media {
+  display: flex;
+  border-radius: 100%;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+
+  &:hover {
+    background-color: var(--shape-stroke);
+  }
+
+  & .icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+  }
+
+  & .facebook {
+    background-image: url(../assets/icons/social-medias/facebook.svg);
+  }
+
+  &:hover .facebook {
+    background-image: url(../assets/icons/social-medias/facebook-hover.svg);
+  }
+
+  & .instagram {
+    background-image: url(../assets/icons/social-medias/instagram.svg);
+  }
+
+  &:hover .instagram {
+    background-image: url(../assets/icons/social-medias/instagram-hover.svg);
+  }
+
+  & .twitter {
+    background-image: url(../assets/icons/social-medias/twitter.svg);
+  }
+
+  &:hover .twitter {
+    background-image: url(../assets/icons/social-medias/twitter-hover.svg);
+  }
+
+  & .discord {
+    background-image: url(../assets/icons/social-medias/discord.svg);
+  }
+
+  &:hover .discord {
+    background-image: url(../assets/icons/social-medias/discord-hover.svg);
+  }
+
+  & .whatsapp {
+    background-image: url(../assets/icons/social-medias/whatsapp.svg);
+  }
+
+  &:hover .whatsapp {
+    background-image: url(../assets/icons/social-medias/whatsapp-hover.svg);
+  }
+
+  & .mail {
+    background-image: url(../assets/icons/social-medias/mail.svg);
+  }
+
+  &:hover .mail {
+    background-image: url(../assets/icons/social-medias/mail-hover.svg);
+  }
+}
+/* HTML para social media
+    <a href="#" class="social-media">
+      <span class="icon facebook"></span>
+    </a>
+ */
