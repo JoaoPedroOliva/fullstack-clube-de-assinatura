@@ -2,11 +2,26 @@ section.hero {
   max-width: 23.4375rem;
   height: 29rem;
 
+  position: relative;
+  overflow: hidden;
+
   display: flex;
   flex-direction: column;
   gap: 3rem;
 
-  background: url(../assets/hero/hero-background.png) no-repeat center/cover;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url(../assets/hero/hero-background.png) no-repeat center/cover;
+    animation: apper 3s ease forwards;
+    z-index: 0;
+  }
+
+  & > * {
+    position: relative;
+    z-index: 1;
+  }
 
   & header {
     padding-top: 1.25rem;
@@ -27,6 +42,8 @@ section.hero {
     text-align: center;
     gap: 1rem;
 
+    animation: apper 5s;
+
     margin-inline: 1.25rem;
 
     width: 20.9375rem;
@@ -34,6 +51,8 @@ section.hero {
     & p {
       font: var(--fw-base) var(--fs-sm)/1.4 var(--ff-base);
       color: var(--text-body);
+
+      animation: apper 6s;
     }
   }
 }
@@ -68,5 +87,14 @@ section.hero {
         font-size: var(--fs-lg);
       }
     }
+  }
+}
+
+@keyframes apper {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
   }
 }
