@@ -1,0 +1,52 @@
+.books {
+  margin-top: 2rem;
+  max-width: 23.4375rem;
+  height: 15.6875rem;
+
+  padding-inline: 1.25rem;
+
+  text-align: center;
+
+  display: grid;
+
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+
+  p {
+    font: var(--ff-medium) var(--fs-base)/1.4 var(--ff-base);
+    color: var(--text-body);
+  }
+
+  img {
+    width: 2.5rem;
+    height: 2.5rem;
+    position: absolute;
+    transform: rotate(15deg);
+  }
+
+  img[src*="opened-spellbook"] {
+    left: 15.75rem;
+    top: 1.75rem;
+  }
+
+  img[src*="crystal-ball"] {
+    left: 19.103125rem;
+    bottom: 2.000625rem;
+  }
+
+  img[src*="ouija-planchette"] {
+    width: 2rem;
+    height: 2rem;
+    transform: rotate(-30deg);
+    left: 0.875rem;
+    bottom: 3.143125rem;
+  }
+}
+
+@media (width >= 80em) {
+  .mobile {
+    display: none;
+  }
+}
