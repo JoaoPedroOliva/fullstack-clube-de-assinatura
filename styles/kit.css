@@ -26,7 +26,7 @@
       }
     }
 
-    p {
+    & p {
       font: var(--fw-base) var(--fs-sm)/1.4 var(--ff-base);
     }
   }
@@ -77,19 +77,34 @@
       top: 200.72px;
     }
 
-    img[src*="seta-1"] {
-      left: 41.41px;
-      top: 48.09px;
-    }
+    & figure {
+      position: absolute;
+      background-size: contain;
+      background-repeat: no-repeat;
 
-    img[src*="seta-2"] {
-      left: 25.81px;
-      top: 177.51px;
-    }
+      &.seta-1 {
+        width: 58.74px;
+        height: 10.1px;
+        background-image: url(../assets/icons/seta-1.svg);
+        left: 41.41px;
+        top: 48.09px;
+      }
 
-    img[src*="seta-3"] {
-      left: 260.63px;
-      top: 242.81px;
+      &.seta-2 {
+        width: 35.29px;
+        height: 42.75px;
+        background-image: url(../assets/icons/seta-2.svg);
+        left: 25.81px;
+        top: 177.51px;
+      }
+
+      &.seta-3 {
+        width: 50.96px;
+        height: 50.99px;
+        background-image: url(../assets/icons/seta-3.svg);
+        left: 240.63px;
+        top: 242.81px;
+      }
     }
 
     .text {
@@ -111,6 +126,138 @@
       .pagina {
         top: 299.69px;
         left: 208.58px;
+      }
+    }
+  }
+}
+
+@media (width >= 80em) {
+  .kit {
+    max-width: 90rem;
+    height: 99.125rem;
+
+    gap: 4.125rem;
+
+    & header {
+      margin-top: 14.6875rem;
+
+      & .title {
+        margin-bottom: 5px;
+
+        gap: 1rem;
+
+        & img {
+          width: 2rem;
+          height: 2rem;
+        }
+
+        & h2 {
+          font: var(--fw-bold) var(--fs-xl) var(--ff-base);
+          color: var(--text-title);
+        }
+      }
+
+      & p {
+        font: var(--fw-base) var(--fs-base)/1.4 var(--ff-base);
+        color: var(--text-body);
+      }
+    }
+
+    .box {
+      border: 1px solid red;
+      height: 57.5rem;
+
+      & img[src*="book"] {
+        width: 467px;
+        height: 617px;
+        left: 473px;
+        top: 134px;
+      }
+
+      & img[src*="bookmark-yellow"] {
+        width: 172px;
+        height: 536px;
+        transform: rotate(12deg);
+        left: 880px;
+        top: 50px;
+        border-radius: 0.5rem;
+      }
+
+      & img[src*="bookmark-purple"] {
+        width: 172px;
+        height: 536px;
+        transform: rotate(22deg);
+        left: 975px;
+        top: 170px;
+        border-radius: 0.5rem;
+      }
+
+      & img[src*="pin"] {
+        width: 222px;
+        height: 254px;
+        transform: rotate(-8deg);
+        left: 340px;
+        top: 569px;
+      }
+
+      img[src*="seta-1"] {
+        left: 335px;
+        top: 115px;
+      }
+
+      img[src*="seta-2"] {
+        left: 25.81px;
+        top: 177.51px;
+      }
+
+      img[src*="seta-3"] {
+        left: 260.63px;
+        top: 242.81px;
+      }
+
+      & figure {
+        &.seta-1 {
+          width: 174.3px;
+          height: 30px;
+          left: 335px;
+          top: 115.5px;
+        }
+
+        &.seta-2 {
+          width: 104.85px;
+          height: 127px;
+          left: 288.65px;
+          top: 500px;
+        }
+
+        &.seta-3 {
+          width: 145.45px;
+          height: 151.5px;
+          left: 986.3px;
+          top: 694px;
+        }
+      }
+
+      .text {
+        span {
+          font: var(--fw-base) var(--fs-base)/1.4 var(--ff-base);
+          position: absolute;
+        }
+
+        .livro {
+          left: 255px;
+          top: 70px;
+        }
+
+        .broche {
+          left: 272px;
+          top: 455px;
+        }
+
+        .pagina {
+          left: 897px;
+          top: 863px;
+        }
       }
     }
   }
