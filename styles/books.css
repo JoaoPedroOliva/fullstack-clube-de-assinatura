@@ -15,8 +15,8 @@
   position: relative;
 
   p {
-    font: var(--ff-medium) var(--fs-base)/1.4 var(--ff-base);
-    color: var(--text-body);
+    font: var(--fw-medium) var(--fs-base)/1.4 var(--ff-base);
+    color: #e2e7e980;
   }
 
   img {
@@ -45,8 +45,110 @@
   }
 }
 
+@media (width < 80em) {
+  .desktop {
+    display: none;
+  }
+}
+
 @media (width >= 80em) {
   .mobile {
     display: none;
+  }
+
+  .books {
+    margin-top: 6rem;
+    max-width: 75rem;
+    height: 25rem;
+
+    margin-inline: 7.5rem;
+
+    p.desktop {
+      font: var(--fw-medium) var(--fs-xl)/2 var(--ff-base);
+      line-height: 2;
+
+      span {
+        font-weight: var(--fw-bold);
+        color: #e2e7e980;
+      }
+
+      .p1 {
+        --final-color: var(--text-body);
+        animation: text-color 1s linear forwards;
+
+        span {
+          --final-color: var(--blue-light);
+          animation: text-color 1s linear forwards;
+        }
+      }
+
+      .p2 {
+        --final-color: var(--text-body);
+        animation: text-color 1s 1s linear forwards;
+
+        span {
+          --final-color: var(--blue-light);
+          animation: text-color 1s 1s linear forwards;
+        }
+      }
+
+      .p3 {
+        --final-color: var(--text-body);
+        animation: text-color 1s 2s linear forwards;
+
+        span {
+          --final-color: var(--blue-light);
+          animation: text-color 1s 2s linear forwards;
+        }
+      }
+    }
+
+    img {
+      scale: 0;
+    }
+
+    img[src*="opened-spellbook"] {
+      width: 5.5rem;
+      height: 5.5rem;
+      left: 33.0625rem;
+      top: 0.51625rem;
+      transform: rotate(20.76deg);
+
+      animation: scale 0.5s linear forwards;
+      view-timeline-name: --books;
+    }
+
+    img[src*="ouija-planchette"] {
+      width: 5rem;
+      height: 5rem;
+      left: 33.96px;
+      bottom: 65.96px;
+      transform: rotate(99.47deg);
+      animation: scale 0.5s linear 1.5s forwards;
+    }
+
+    img[src*="crystal-ball"] {
+      width: 4.5rem;
+      height: 4.5rem;
+      left: 1114.14px;
+      bottom: 70.14px;
+      transform: rotate(-14.48deg);
+      animation: scale 0.5s linear 2.5s forwards;
+    }
+  }
+}
+
+@keyframes scale {
+  to {
+    scale: 1;
+  }
+}
+
+@keyframes text-color {
+  50% {
+    color: var(--final-color);
+  }
+  100% {
+    color: var(--final-color);
   }
 }
