@@ -1,0 +1,117 @@
+.kit {
+  max-width: 23.4375rem;
+  height: 39.4375rem;
+
+  display: grid;
+
+  gap: 4rem;
+
+  & header {
+    margin-top: 6.5rem;
+    text-align: center;
+
+    & .title {
+      margin-bottom: 0.5rem;
+
+      display: flex;
+      gap: 0.75rem;
+
+      justify-content: center;
+
+      align-items: center;
+
+      & img {
+        width: 1.25rem;
+        height: 1.25rem;
+      }
+    }
+
+    p {
+      font: var(--fw-base) var(--fs-sm)/1.4 var(--ff-base);
+    }
+  }
+
+  .box {
+    text-align: left;
+    justify-content: start;
+    height: 19.9375rem;
+    position: relative;
+
+    & img {
+      position: absolute;
+    }
+
+    img[src*="book"] {
+      width: 157.19px;
+      height: 207.68px;
+      left: 87.86px;
+      top: 53.77px;
+    }
+
+    img[src*="bookmark-yellow"] {
+      width: 58.4px;
+      height: 180.92px;
+      transform: rotate(11.72deg);
+      left: 230.12px;
+      top: 25.03px;
+      border-radius: 1.35rem;
+      z-index: -1;
+    }
+
+    img[src*="bookmark-purple"] {
+      width: 57.89px;
+      height: 180.41px;
+      transform: rotate(22.09deg);
+      left: 260.27px;
+      top: 59.58px;
+      border-radius: 1.35rem;
+      z-index: -2;
+    }
+
+    img[src*="pin"] {
+      width: 74.89px;
+      height: 85.4px;
+      transform: rotate(-7.55deg);
+      z-index: -1;
+      left: 40.81px;
+      top: 200.72px;
+    }
+
+    img[src*="seta-1"] {
+      left: 41.41px;
+      top: 48.09px;
+    }
+
+    img[src*="seta-2"] {
+      left: 25.81px;
+      top: 177.51px;
+    }
+
+    img[src*="seta-3"] {
+      left: 260.63px;
+      top: 242.81px;
+    }
+
+    .text {
+      span {
+        font: var(--fw-base) var(--fs-tag) var(--ff-base);
+        position: absolute;
+      }
+
+      .livro {
+        top: 24.77px;
+        left: 10.46px;
+      }
+
+      .broche {
+        top: 154.36px;
+        left: 11.12px;
+      }
+
+      .pagina {
+        top: 299.69px;
+        left: 208.58px;
+      }
+    }
+  }
+}
