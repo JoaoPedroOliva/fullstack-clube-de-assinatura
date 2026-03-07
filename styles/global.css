@@ -75,6 +75,15 @@ a {
   }
 }
 
+li {
+  list-style: none;
+}
+
+button {
+  appearance: none;
+  border: none;
+}
+
 @media (width >= 80em) {
   :root {
     --fs-lg: 1.25rem;

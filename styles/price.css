@@ -1,0 +1,126 @@
+.price {
+  max-width: 23.4375rem;
+  max-height: 44.5rem;
+  display: grid;
+  gap: 3rem;
+
+  & h2 {
+    text-align: center;
+    max-width: 23.4375rem;
+  }
+
+  .cards {
+    max-width: 78rem;
+
+    margin-left: 3.25rem;
+    margin-bottom: 6.5rem;
+
+    display: flex;
+
+    gap: 1rem;
+
+    .card {
+      background-color: var(--shape-base);
+      border: 1px solid var(--shape-stroke);
+      border-radius: 1.5rem;
+      width: 17.5rem;
+      height: 25rem;
+
+      padding: 2rem;
+      padding-bottom: 1.75rem;
+
+      display: flex;
+      flex-direction: column;
+
+      & header {
+        display: grid;
+        gap: 1.5rem;
+
+        .header {
+          display: flex;
+          justify-content: space-between;
+
+          align-items: center;
+
+          & span {
+            background-color: var(--shape-stroke);
+            padding: 0.5625rem 1.25rem;
+            border-radius: 999px;
+            text-transform: uppercase;
+            font: var(--fw-bold) var(--fs-tag) var(--ff-base);
+            letter-spacing: 5%;
+          }
+        }
+
+        & h3 {
+          color: var(--blue-light);
+
+          &.semestral {
+            color: var(--pink-light);
+          }
+        }
+
+        & .price-card {
+          display: grid;
+          gap: 0.5rem;
+
+          & span {
+            font: var(--fw-bold) var(--fs-xxl) var(--ff-base);
+            color: var(--text-title);
+
+            & span {
+              font-size: var(--fs-base);
+            }
+          }
+
+          & p {
+            font: var(--fw-base) var(--fs-sm)/1.4 var(--ff-base);
+            color: var(--text-label);
+          }
+        }
+      }
+
+      .topic-button {
+        margin-top: auto;
+        display: grid;
+        gap: 1.5rem;
+
+        & li {
+          display: grid;
+          gap: 0.75rem;
+
+          .topic {
+            display: flex;
+
+            gap: 0.5rem;
+
+            align-items: center;
+
+            & img {
+              width: 14.06px;
+              height: 14.07px;
+            }
+
+            & ul {
+              font: var(--fw-base) var(--fs-xs)/1.4 var(--ff-base);
+            }
+          }
+        }
+
+        & button {
+          padding-inline: 1.25rem;
+          border-radius: 0.5rem;
+
+          background-color: var(--blue-dark);
+
+          font: var(--fw-bold) var(--fs-sm) var(--ff-base);
+          color: var(--text-title);
+
+          &.semestral {
+            background-color: var(--pink-dark);
+          }
+        }
+      }
+    }
+  }
+}
