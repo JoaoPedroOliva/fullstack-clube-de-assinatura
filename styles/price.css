@@ -144,15 +144,50 @@
     }
   }
 
-  .cards {
+  .price .cards {
     max-width: 65.625rem;
+    width: 100%;
     height: 37.875rem;
+    margin-inline: auto;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: visible;
+
+    & .card {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transition:
+        transform 400ms ease,
+        opacity 400ms ease;
+
+      &.mensal {
+        z-index: 1;
+        opacity: 0;
+        transform: translate(-56%, -50%) scale(0.9);
+      }
+
+      &.semestral {
+        z-index: 3;
+        transform: translate(-50%, -50%);
+        box-shadow: 0 1.5rem 3rem rgb(0 0 0 / 0.35);
+      }
+
+      &.anual {
+        z-index: 1;
+        opacity: 0;
+        transform: translate(-44%, -50%) scale(0.9);
+      }
+    }
 
     & figure {
       background-image: url(../assets/icons/star-pink.svg);
       background-size: cover;
 
       position: absolute;
+      z-index: 4;
 
       text-align: center;
       justify-content: center;
@@ -160,27 +195,37 @@
       &.star-1 {
         width: 1.625rem;
         height: 1.625rem;
+        left: calc(50% - 13.75rem);
+        top: 4.5rem;
       }
 
       &.star-2 {
         width: 0.81625rem;
         height: 0.81625rem;
+        left: calc(50% - 14.25rem);
+        top: 7rem;
       }
 
       &.star-3 {
         width: 1.45125rem;
         height: 1.45125rem;
+        left: calc(50% + 10.75rem);
+        bottom: 5.5rem;
       }
 
       &.star-4 {
         width: 0.703125rem;
         height: 0.703125rem;
+        left: calc(50% + 8.75rem);
+        bottom: 6rem;
       }
 
       &.bunny {
         background-image: url(../assets/icons/Bunny.svg);
         width: 2.815625rem;
         height: 3.120625rem;
+        left: calc(50% - 7rem);
+        top: 3.2rem;
       }
     }
   }
